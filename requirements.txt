@@ -1,0 +1,5 @@
+requests == 2.32.5
+pygame == 2.6.1
+playsound == 1.2.2
+edge_tts == 7.2.3
+pytest == 9.0.1
